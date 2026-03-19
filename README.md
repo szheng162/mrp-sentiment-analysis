@@ -1,9 +1,21 @@
 # MRP Sentiment Analysis Demo
 
+Demo video: https://youtu.be/vxoQw1DHcMI
+
 ## Project Goal
 
 This mini project demonstrates how to use a pretrained BERT model for English sentiment analysis.
 The goal is to provide a very simple and easy-to-run demo for an Artificial Intelligence MRP assignment.
+
+## Demo
+
+This repository includes a runnable demo script for English sentiment analysis:
+
+```bash
+python sentiment_demo.py
+```
+
+You can also watch the demo video here: https://youtu.be/vxoQw1DHcMI
 
 ## Method
 
@@ -60,3 +72,4 @@ The demo includes both clear and slightly ambiguous examples so the output is mo
 - `README.md`: Project overview and instructions
 - `requirements.txt`: Required Python packages
 - `sentiment_demo.py`: Simple sentiment analysis demo script with multiple review cases
+- `BERT_MRP_Sentiment_Analysis.pdf`: Project presentation document
